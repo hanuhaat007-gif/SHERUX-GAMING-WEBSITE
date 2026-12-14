@@ -4,200 +4,244 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SHERUX GAMING | Official Gaming Hub</title>
-<meta name="description" content="Welcome to SHERUX GAMING. Truck, tractor, bus and car racing gameplay.">
+<title>SHERUX GAMING | Drive Like A King</title>
+<meta name="description" content="Official SHERUX GAMING website - Truck, Tractor, Bus and Car Driving Games.">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{--red:#ff253a;--gold:#ffbd45;--bg:#08090d;--card:#14161d;--muted:#a6a8b1}
-body{font-family:Arial,sans-serif;background:var(--bg);color:white;line-height:1.6}
-a{text-decoration:none;color:inherit}
-header{position:sticky;top:0;z-index:10;background:#08090dec;border-bottom:1px solid #292a32}
-.nav{max-width:1150px;margin:auto;padding:15px 20px;display:flex;align-items:center;justify-content:space-between}
-.brand{font-size:23px;font-weight:900;letter-spacing:1px}
-.brand span{color:var(--red)}
-nav{display:flex;gap:24px}
-nav a{font-size:14px;color:#ddd}
-nav a:hover{color:var(--gold)}
-.hero{min-height:580px;display:flex;align-items:center;padding:70px 7%;background:linear-gradient(90deg,#08090df2 0%,#08090dba 48%,#08090d35 100%),url('https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=2000&q=85') center/cover}
-.hero-content{max-width:700px}
-.tag{color:var(--gold);font-weight:bold;letter-spacing:4px;font-size:12px}
-h1{font-size:clamp(42px,8vw,76px);line-height:1.05;margin:18px 0}
-h1 span{color:var(--red)}
-.hero p{color:#ddd;max-width:560px;font-size:17px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:7px;font-weight:bold;margin:20px 10px 0 0;transition:.2s}
-.btn-red{background:var(--red);color:white}
-.btn-outline{border:1px solid #777;color:white}
-.btn:hover{transform:translateY(-3px);filter:brightness(1.15)}
-section{max-width:1150px;margin:auto;padding:75px 20px}
-.section-title{text-align:center;margin-bottom:35px}
-.section-title small{color:var(--red);letter-spacing:3px;font-weight:bold}
-.section-title h2{font-size:34px;margin-top:5px}
-.section-title p{color:var(--muted);margin-top:7px}
-.games{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.game{background:var(--card);border:1px solid #292b34;border-radius:13px;overflow:hidden;transition:.25s}
-.game:hover{transform:translateY(-6px);border-color:var(--red)}
-.game img{width:100%;height:190px;object-fit:cover;display:block}
-.game-info{padding:20px}
-.game-info h3{font-size:20px}
-.game-info p{color:var(--muted);font-size:14px;margin:8px 0 12px}
-.game-info a{display:inline-block;color:var(--gold);font-weight:bold;font-size:14px}
-.feature{background:linear-gradient(135deg,#171820,#0b0c11);border:1px solid #30313a;border-radius:15px;padding:25px;display:grid;grid-template-columns:1.2fr 1fr;gap:25px;align-items:center}
-.feature iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:10px}
-.feature p{color:var(--muted);margin-top:10px}
-.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
-.category{background:var(--card);padding:25px 12px;text-align:center;border:1px solid #292b34;border-radius:12px}
-.category svg{width:38px;height:38px;color:var(--gold);margin-bottom:10px}
-.category h3{font-size:16px}
-.about{text-align:center;max-width:760px;margin:auto}
-.about p{color:var(--muted);margin-top:12px}
-.socials{display:flex;justify-content:center;gap:15px;flex-wrap:wrap;margin-top:25px}
-.social{display:flex;align-items:center;gap:10px;padding:13px 18px;background:#171820;border:1px solid #353640;border-radius:9px;font-weight:bold}
-.social svg{width:23px;height:23px}
-.social:hover{border-color:var(--red);transform:translateY(-3px)}
-footer{text-align:center;border-top:1px solid #292a32;padding:25px;color:var(--muted);font-size:13px}
-footer strong{color:white}
-@media(max-width:750px){
- nav{gap:12px;flex-wrap:wrap;justify-content:flex-end}
- nav a{font-size:12px}
- .nav{padding:12px}
- .brand{font-size:18px}
- .hero{min-height:500px;padding:60px 22px;background-position:60% center}
- .games{grid-template-columns:1fr}
- .feature{grid-template-columns:1fr}
- .categories{grid-template-columns:repeat(2,1fr)}
- section{padding:55px 16px}
- .section-title h2{font-size:28px}
+:root{
+  --bg:#08090d;--panel:#12151d;--panel2:#191d27;
+  --red:#ff263f;--gold:#ffc15a;--white:#fff;--muted:#a6adbb;
 }
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--white);font-family:Arial,sans-serif;line-height:1.6}
+a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;z-index:99;background:#090a0ff2;backdrop-filter:blur(14px);border-bottom:1px solid #292d38}
+.nav{max-width:1200px;margin:auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.logo{font-size:22px;font-weight:1000;letter-spacing:1px}
+.logo b{color:var(--red)}
+.logo small{display:block;color:var(--gold);font-size:9px;letter-spacing:4px}
+nav{display:flex;gap:19px;align-items:center}
+nav a{font-size:13px;font-weight:bold;color:#d9dce5}
+nav a:hover{color:var(--gold)}
+.hero{
+ min-height:590px;display:flex;align-items:center;padding:70px 7%;
+ background:linear-gradient(90deg,#07080df5 0%,#08090dcc 48%,#08090d50 100%),
+ url('https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=2000&q=90') center/cover;
+}
+.hero-inner{max-width:720px}
+.eyebrow{color:var(--gold);font-size:12px;font-weight:bold;letter-spacing:4px}
+.hero h1{font-size:clamp(45px,8vw,82px);line-height:1.02;margin:18px 0}
+.hero h1 span{color:var(--red)}
+.hero p{color:#d5d8e0;font-size:17px;max-width:570px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:7px;font-weight:bold;font-size:13px;margin:22px 9px 0 0;transition:.2s}
+.btn-red{background:var(--red);color:white}
+.btn-line{border:1px solid #737987;color:white}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.15)}
+section{max-width:1200px;margin:auto;padding:75px 20px}
+.section-head{text-align:center;margin-bottom:35px}
+.section-head small{color:var(--red);font-weight:bold;letter-spacing:3px}
+.section-head h2{font-size:clamp(27px,5vw,38px);margin-top:5px}
+.section-head p{color:var(--muted);margin-top:5px}
+.quick-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:-35px;position:relative;padding:0 20px}
+.stat{background:#151821;border:1px solid #303440;border-radius:10px;text-align:center;padding:18px 8px}
+.stat strong{display:block;color:var(--gold);font-size:23px}
+.stat span{font-size:11px;color:var(--muted);letter-spacing:1px}
+.games-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+.game-link{display:flex;align-items:center;gap:14px;padding:17px;background:var(--panel);border:1px solid #292e3a;border-radius:10px;transition:.2s}
+.game-link:hover{border-color:var(--red);transform:translateY(-3px);background:var(--panel2)}
+.game-icon{width:48px;height:48px;flex-shrink:0;border-radius:12px;background:#25202a;display:grid;place-items:center;color:var(--gold);font-size:23px}
+.game-link h3{font-size:15px}
+.game-link p{font-size:12px;color:var(--muted)}
+.arrow{margin-left:auto;color:var(--red);font-size:21px}
+.apps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.app-card{background:var(--panel);border:1px solid #292e3a;border-radius:12px;padding:22px;text-align:center}
+.app-icon{width:53px;height:53px;border-radius:15px;background:#25202a;margin:0 auto 12px;display:grid;place-items:center;font-size:23px;color:var(--gold);font-weight:bold}
+.app-card h3{font-size:17px}
+.app-card p{font-size:12px;color:var(--muted);margin:5px 0 13px}
+.app-card a{color:var(--gold);font-size:12px;font-weight:bold}
+.cloud-card{background:linear-gradient(120deg,#191d29,#10121a);border:1px solid #363c4a;border-radius:15px;padding:32px;text-align:center}
+.cloud-card h3{font-size:25px}
+.cloud-card p{color:var(--muted);margin:8px auto;max-width:620px}
+.cloud-link{display:inline-block;margin-top:15px;padding:13px 20px;border-radius:8px;background:var(--red);font-weight:bold;font-size:13px}
+.video-box{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center;background:var(--panel);border:1px solid #303440;padding:20px;border-radius:14px}
+.video-box iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:9px}
+.video-box p{color:var(--muted);margin-top:10px}
+.about{text-align:center;max-width:760px;margin:auto}
+.about p{color:var(--muted);margin-top:10px}
+.socials{display:flex;justify-content:center;gap:13px;flex-wrap:wrap;margin-top:24px}
+.social{display:flex;align-items:center;gap:10px;background:var(--panel2);border:1px solid #343946;border-radius:9px;padding:12px 17px;font-weight:bold;font-size:13px}
+.social svg{width:22px;height:22px}
+.social:hover{border-color:var(--red);transform:translateY(-3px)}
+.contact{margin-top:28px;color:var(--muted)}
+.contact a{color:var(--gold)}
+footer{text-align:center;border-top:1px solid #292d38;padding:25px 15px;color:var(--muted);font-size:12px}
+footer strong{color:white}
+@media(max-width:720px){
+ .nav{flex-direction:column;gap:9px}
+ nav{gap:14px;flex-wrap:wrap;justify-content:center}
+ nav a{font-size:12px}
+ .hero{min-height:520px;padding:55px 22px;background-position:60% center}
+ .quick-stats{grid-template-columns:repeat(2,1fr);margin-top:-25px}
+ .games-grid{grid-template-columns:1fr}
+ .apps-grid{grid-template-columns:repeat(2,1fr)}
+ .video-box{grid-template-columns:1fr}
+ section{padding:58px 16px}
+}
+@media(max-width:390px){.apps-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 
 <header>
-<div class="nav">
-<a class="brand" href="#">SHERUX<span> GAMING</span></a>
-<nav>
-<a href="#home">Home</a>
-<a href="#games">Games</a>
-<a href="#videos">Videos</a>
-<a href="#about">About</a>
-</nav>
-</div>
+ <div class="nav">
+  <a class="logo" href="#home">SHERUX <b>GAMING</b><small>DRIVE LIKE A KING</small></a>
+  <nav>
+   <a href="#home">HOME</a>
+   <a href="#games">GAMES</a>
+   <a href="#editing">EDITING</a>
+   <a href="#cloud">CLOUD</a>
+   <a href="#social">SOCIAL</a>
+  </nav>
+ </div>
 </header>
 
 <main>
 <div class="hero" id="home">
-<div class="hero-content">
-<div class="tag">WELCOME TO MY GAMING WORLD</div>
-<h1>DRIVE LIKE A <span>KING.</span></h1>
-<p>Experience powerful trucks, tractor adventures, bus driving and exciting car racing. Welcome to the official SHERUX GAMING website.</p>
-<a class="btn btn-red" href="https://youtube.com/@sheruxgaming-x2f" target="_blank">▶ WATCH VIDEOS</a>
-<a class="btn btn-outline" href="#games">EXPLORE GAMES ↓</a>
+ <div class="hero-inner">
+  <div class="eyebrow">WELCOME TO MY GAMING WORLD</div>
+  <h1>DRIVE LIKE A <span>KING.</span></h1>
+  <p>Gaming is my passion. Driving is my style! Explore truck driving, tractor adventures, bus simulators and exciting car racing with SHERUX GAMING.</p>
+  <a class="btn btn-red" href="https://youtube.com/@sheruxgaming-x2f" target="_blank">▶ SUBSCRIBE ON YOUTUBE</a>
+  <a class="btn btn-line" href="#games">EXPLORE GAMES ↓</a>
+ </div>
 </div>
+
+<div class="quick-stats">
+ <div class="stat"><strong>10+</strong><span>GAMES</span></div>
+ <div class="stat"><strong>4</strong><span>DRIVING CATEGORIES</span></div>
+ <div class="stat"><strong>3</strong><span>SOCIAL PLATFORMS</span></div>
+ <div class="stat"><strong>24/7</strong><span>GAMING PASSION</span></div>
 </div>
 
 <section id="games">
-<div class="section-title">
-<small>PLAY YOUR FAVOURITE</small>
-<h2>GAME DOWNLOADS</h2>
-<p>Explore driving and racing games.</p>
-</div>
-<div class="games">
-<article class="game">
-<img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=900&q=80" alt="Truck driving">
-<div class="game-info">
-<h3>Truck Simulator: Ultimate</h3>
-<p>Drive powerful trucks and explore long roads.</p>
-<a href="https://play.google.com/store/apps/details?id=com.zuuks.truck.simulator.ultimate" target="_blank">DOWNLOAD GAME ↗</a>
-</div>
-</article>
-<article class="game">
-<img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=900&q=80" alt="Tractor farming">
-<div class="game-info">
-<h3>Indian Tractor Simulator</h3>
-<p>Enjoy tractor driving and farming adventures.</p>
-<a href="https://play.google.com/store/apps/details?id=com.PixelXYZGames.IndianTractorSimulator" target="_blank">DOWNLOAD GAME ↗</a>
-</div>
-</article>
-<article class="game">
-<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=80" alt="Sports car">
-<div class="game-info">
-<h3>Asphalt Legends</h3>
-<p>High-speed car racing and multiplayer action.</p>
-<a href="https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftA9HM" target="_blank">DOWNLOAD GAME ↗</a>
-</div>
-</article>
-</div>
+ <div class="section-head">
+  <small>YOUR GAMING COLLECTION</small>
+  <h2>GAMES</h2>
+  <p>Choose a game. Tap its name to open Google Play Store.</p>
+ </div>
+
+ <div class="games-grid">
+  <a class="game-link" href="https://play.google.com/store/apps/details?id=com.zuuks.truck.simulator.ultimate" target="_blank">
+   <div class="game-icon">🚛</div><div><h3>Truck Simulator: Ultimate</h3><p>Truck Driving Simulator</p></div><span class="arrow">↗</span>
+  </a>
+  <a class="game-link" href="https://play.google.com/store/apps/details?id=com.WandaSoftware.TruckersofEurope3" target="_blank">
+   <div class="game-icon">🚚</div><div><h3>Truckers of Europe 3</h3><p>European Truck Driving</p></div><span class="arrow">↗</span>
+  </a>
+  <a class="game-link" href="https://play.google.com/store/apps/details?id=com.maleo.bussimulatorid" target="_blank">
+   <div class="game-icon">🚌</div><div><h3>Bus Simulator Indonesia</h3><p>Bus Driving Adventure</p></div><span class="arrow">↗</span>
+  </a>
+  <a class="game-link" href="https://play.google.com/store/search?q=World%20Truck%20Driving%20Simulator&c=apps" target="_blank">
+   <div class="game-icon">🚛</div><div><h3>World Truck Driving Simulator</h3><p>Heavy Truck Simulation</p></div><span class="arrow">↗</span>
+  </a>
+  <a class="game-link" href="https://play.google.com/store/search?q=Indian%20Tractor%20Simulator&c=apps" target="_blank">
+   <div class="game-icon">🚜</div><div><h3>Indian Tractor Simulator</h3><p>Tractor Driving</p></div><span class="arrow">↗</span>
+  </a>
+  <a class="game-link" href="https://play.google.com/store/search?q=OTR%20Offroad%20Simulator&c=apps" target="_blank">
+   <div class="game-icon">🏞️</div><div><h3>OTR Offroad Simulator</h3><p>Offroad Driving</p></div><span class="arrow">↗</span>
+  </a>
+  <a class="game-link" href="https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftA9HM" target="_blank">
+   <div class="game-icon">🏎️</div><div><h3>Asphalt Legends</h3><p>Car Racing</p></div><span class="arrow">↗</span>
+  </a>
+  <a class="game-link" href="https://play.google.com/store/apps/details?id=com.carxtech.sr" target="_blank">
+   <div class="game-icon">🏁</div><div><h3>CarX Street</h3><p>Open World Car Racing</p></div><span class="arrow">↗</span>
+  </a>
+  <a class="game-link" href="https://play.google.com/store/apps/details?id=com.olzhas.carparking.multyplayer" target="_blank">
+   <div class="game-icon">🚘</div><div><h3>Car Parking Multiplayer</h3><p>Driving and Parking</p></div><span class="arrow">↗</span>
+  </a>
+  <a class="game-link" href="https://play.google.com/store/apps/details?id=com.aim.racing" target="_blank">
+   <div class="game-icon">🏎️</div><div><h3>Extreme Car Driving Simulator</h3><p>Car Driving Simulator</p></div><span class="arrow">↗</span>
+  </a>
+ </div>
 </section>
 
-<section>
-<div class="section-title">
-<small>OUR GAMING WORLD</small>
-<h2>GAMES WE PLAY</h2>
-</div>
-<div class="categories">
-<div class="category">
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="15" height="10" rx="2"/><path d="M17 10h3l2 3v4h-5M6 17a2 2 0 1 0 4 0m7 0a2 2 0 1 0 4 0"/></svg>
-<h3>TRUCK</h3>
-</div>
-<div class="category">
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="7" cy="17" r="4"/><circle cx="19" cy="17" r="2"/><path d="M7 13V8h7l3 5M2 17h2m7 0h6M10 8V5h4"/></svg>
-<h3>TRACTOR</h3>
-</div>
-<div class="category">
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 10h18M8 3v7m8-7v7M7 15h10m-8 3h6"/></svg>
-<h3>BUS</h3>
-</div>
-<div class="category">
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 15l2-6h14l2 6v4H3z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/><path d="M6 9l2-4h8l2 4"/></svg>
-<h3>CAR RACING</h3>
-</div>
-</div>
+<section id="editing">
+ <div class="section-head">
+  <small>VIDEO CREATION TOOLS</small>
+  <h2>EDITING APPS</h2>
+  <p>Useful apps for creating and editing gaming videos.</p>
+ </div>
+ <div class="apps-grid">
+  <div class="app-card"><div class="app-icon">VN</div><h3>VN Video Editor</h3><p>Video editing</p><a href="https://play.google.com/store/search?q=VN%20Video%20Editor&c=apps" target="_blank">OPEN PLAY STORE ↗</a></div>
+  <div class="app-card"><div class="app-icon">C</div><h3>CapCut</h3><p>Video editing tools</p><a href="https://play.google.com/store/search?q=CapCut&c=apps" target="_blank">OPEN PLAY STORE ↗</a></div>
+  <div class="app-card"><div class="app-icon">▶</div><h3>YouTube Create</h3><p>Video creation</p><a href="https://play.google.com/store/search?q=YouTube%20Create&c=apps" target="_blank">OPEN PLAY STORE ↗</a></div>
+  <div class="app-card"><div class="app-icon">P</div><h3>PixelLab</h3><p>Thumbnail and text design</p><a href="https://play.google.com/store/search?q=PixelLab&c=apps" target="_blank">OPEN PLAY STORE ↗</a></div>
+  <div class="app-card"><div class="app-icon">K</div><h3> KineMaster</h3><p>Video editor</p><a href="https://play.google.com/store/search?q=KineMaster&c=apps" target="_blank">OPEN PLAY STORE ↗</a></div>
+  <div class="app-card"><div class="app-icon">C</div><h3>Canva</h3><p>Posters and graphics</p><a href="https://play.google.com/store/search?q=Canva&c=apps" target="_blank">OPEN PLAY STORE ↗</a></div>
+ </div>
+</section>
+
+<section id="cloud">
+ <div class="section-head">
+  <small>ONLINE TOOLS</small>
+  <h2>CLOUD</h2>
+  <p>Cloud and online service link.</p>
+ </div>
+ <div class="cloud-card">
+  <h3>UPLIKA CLOUD</h3>
+  <p>Open the Uplika link below to access the cloud/API service. This button opens the address you provided.</p>
+  <a class="cloud-link" href="https://api.uplika.com/mcp" target="_blank" rel="noopener">OPEN UPLIKA ↗</a>
+ </div>
 </section>
 
 <section id="videos">
-<div class="section-title">
-<small>WATCH THE ACTION</small>
-<h2>FEATURED GAMEPLAY</h2>
-<p>Watch the latest SHERUX GAMING video.</p>
-</div>
-<div class="feature">
-<div>
-<h2>DRIVING GAMEPLAY</h2>
-<p>Watch truck driving adventures, exciting roads and gaming moments on our YouTube channel.</p>
-<a class="btn btn-red" href="https://youtube.com/watch?v=Wpce0jFSMmo" target="_blank">WATCH VIDEO ↗</a>
-</div>
-<iframe src="https://www.youtube.com/embed/Wpce0jFSMmo" title="SHERUX GAMING video" allowfullscreen loading="lazy"></iframe>
-</div>
+ <div class="section-head">
+  <small>WATCH THE ACTION</small>
+  <h2>FEATURED GAMEPLAY</h2>
+  <p>Latest gaming video from our YouTube channel.</p>
+ </div>
+ <div class="video-box">
+  <div>
+   <h2>SHERUX GAMING VIDEO</h2>
+   <p>Enjoy truck driving gameplay, roads, vehicles and gaming moments. Subscribe to the channel for more videos.</p>
+   <a class="btn btn-red" href="https://youtube.com/watch?v=Wpce0jFSMmo" target="_blank">WATCH VIDEO ↗</a>
+  </div>
+  <iframe src="https://www.youtube.com/embed/Wpce0jFSMmo" title="SHERUX GAMING gameplay" allowfullscreen loading="lazy"></iframe>
+ </div>
 </section>
 
-<section id="about">
-<div class="about">
-<div class="section-title">
-<small>ABOUT THE CHANNEL</small>
-<h2>SHERUX GAMING</h2>
-</div>
-<p>SHERUX GAMING is all about truck driving, tractor, bus and car racing games. Follow our gaming journey and enjoy new gameplay videos.</p>
-<div class="socials">
-<a class="social" href="https://youtube.com/@sheruxgaming-x2f" target="_blank" aria-label="YouTube">
-<svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
-YouTube
-</a>
-<a class="social" href="https://instagram.com/sheruxgaming" target="_blank" aria-label="Instagram">
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1" fill="currentColor"/></svg>
-Instagram
-</a>
-<a class="social" href="https://www.facebook.com/sheruxgaming" target="_blank" aria-label="Facebook">
-<svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5v1.9H7V13h2.8v8h3.7Z"/></svg>
-Facebook
-</a>
-</div>
-</div>
+<section id="social">
+ <div class="about">
+  <div class="section-head">
+   <small>JOIN THE COMMUNITY</small>
+   <h2>FOLLOW SHERUX GAMING</h2>
+   <p>Follow us and stay connected.</p>
+  </div>
+  <div class="socials">
+   <a class="social" href="https://youtube.com/@sheruxgaming-x2f" target="_blank" aria-label="YouTube">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
+    YouTube
+   </a>
+   <a class="social" href="https://instagram.com/sheruxgaming" target="_blank" aria-label="Instagram">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1" fill="currentColor"/></svg>
+    Instagram
+   </a>
+   <a class="social" href="https://www.facebook.com/sheruxgaming" target="_blank" aria-label="Facebook">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5v1.9H7V13h2.8v8h3.7Z"/></svg>
+    Facebook
+   </a>
+  </div>
+  <div class="contact">
+   <p>BUSINESS / CONTACT EMAIL</p>
+   <a href="mailto:hanuhaat007@gmail.com">hanuhaat007@gmail.com</a>
+  </div>
+ </div>
 </section>
 </main>
 
 <footer>
-<p><strong>SHERUX GAMING</strong> | DRIVE LIKE A KING</p>
-<p>© 2026 SHERUX GAMING. All rights reserved.</p>
+ <p><strong>SHERUX GAMING</strong> | DRIVE LIKE A KING!</p>
+ <p>© 2026 SHERUX GAMING. All Rights Reserved.</p>
 </footer>
+
 </body>
 </html>
