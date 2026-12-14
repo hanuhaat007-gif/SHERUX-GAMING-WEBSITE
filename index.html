@@ -4,791 +4,676 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#090909">
+<meta name="theme-color" content="#080808">
 
-<title>SHERUX GAMING | Official Gaming World</title>
-<meta name="description" content="Welcome to SHERUX GAMING. Explore truck, car, bus and tractor simulator gameplay.">
+<title>SHERUX GAMING | Official Gaming Website</title>
+<meta name="description" content="SHERUX GAMING - Truck, Car, Bus and Tractor Simulator Gaming.">
 
 <style>
 :root {
-  --red:#ff202b;
-  --gold:#ffc44d;
-  --bg:#08090d;
-  --panel:#12141b;
-  --text:#f5f5f5;
-  --muted:#a4a6b0;
-  --border:rgba(255,255,255,.10);
+ --red:#f3212e;
+ --gold:#e8b957;
+ --black:#080808;
+ --panel:#141414;
+ --white:#fff;
+ --gray:#aaa;
 }
 
 * {
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
 }
 
-html {
-  scroll-behavior:smooth;
-}
+html {scroll-behavior:smooth;}
 
 body {
-  background:var(--bg);
-  color:var(--text);
-  font-family:Arial,Helvetica,sans-serif;
-  overflow-x:hidden;
+ background:var(--black);
+ color:var(--white);
+ font-family:Arial, sans-serif;
+ overflow-x:hidden;
 }
 
-a {
-  color:inherit;
-  text-decoration:none;
-}
-
-button {
-  font:inherit;
-  cursor:pointer;
-}
+a {text-decoration:none;color:inherit;}
 
 .container {
-  width:min(1160px,92%);
-  margin:auto;
+ width:min(1180px,92%);
+ margin:auto;
 }
 
+/* NAVIGATION */
+
 header {
-  position:sticky;
-  top:0;
-  z-index:1000;
-  background:rgba(8,9,13,.94);
-  backdrop-filter:blur(15px);
-  border-bottom:1px solid rgba(255,32,43,.45);
+ position:sticky;
+ top:0;
+ z-index:1000;
+ background:rgba(5,5,5,.95);
+ backdrop-filter:blur(15px);
+ border-bottom:1px solid rgba(243,33,46,.45);
 }
 
 .navbar {
-  min-height:76px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:15px;
+ min-height:76px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:15px;
 }
 
 .brand {
-  display:flex;
-  align-items:center;
-  gap:10px;
-  font-weight:900;
-  font-size:21px;
-  white-space:nowrap;
+ display:flex;
+ align-items:center;
+ gap:10px;
+ font-size:21px;
+ font-weight:900;
+ letter-spacing:1px;
 }
 
-.brand span {
-  color:var(--red);
-}
+.brand span {color:var(--red);}
 
-.brand-icon {
-  width:43px;
-  height:43px;
-  border:2px solid var(--gold);
-  border-radius:50%;
-  display:grid;
-  place-items:center;
-  color:var(--gold);
-  font-size:24px;
-  box-shadow:0 0 15px rgba(255,196,77,.25);
+.logo {
+ width:45px;
+ height:45px;
+ border:2px solid var(--gold);
+ border-radius:50%;
+ display:grid;
+ place-items:center;
+ color:var(--gold);
+ font-size:26px;
+ box-shadow:0 0 18px #a77b3244;
 }
 
 .nav-links {
-  display:flex;
-  align-items:center;
-  gap:24px;
+ display:flex;
+ align-items:center;
+ gap:24px;
 }
 
 .nav-links a {
-  color:#ddd;
-  font-size:13px;
-  font-weight:bold;
-  transition:.2s;
+ font-size:12px;
+ font-weight:bold;
+ color:#ddd;
+ transition:.3s;
 }
 
-.nav-links a:hover {
-  color:var(--red);
+.nav-links a:hover {color:var(--red);}
+
+.nav-links .subscribe {
+ background:var(--red);
+ color:white;
+ padding:13px 17px;
+ border-radius:5px;
 }
 
-.nav-btn {
-  background:var(--red);
-  padding:12px 17px;
-  border-radius:7px;
-  color:white!important;
+.menu {
+ display:none;
+ background:none;
+ color:white;
+ border:1px solid #555;
+ padding:9px 12px;
+ border-radius:5px;
+ font-size:22px;
 }
 
-.menu-btn {
-  display:none;
-  background:transparent;
-  color:white;
-  border:1px solid var(--border);
-  border-radius:7px;
-  padding:9px 12px;
-  font-size:22px;
-}
+/* HERO BACKGROUND */
 
 .hero {
-  position:relative;
-  min-height:540px;
-  display:flex;
-  align-items:center;
-  overflow:hidden;
-  background:
-    radial-gradient(ellipse at 80% 45%,rgba(255,25,35,.24),transparent 42%),
-    radial-gradient(ellipse at 15% 90%,rgba(255,196,77,.09),transparent 40%),
-    linear-gradient(120deg,#151016,#08090d 65%);
-  border-bottom:1px solid rgba(255,32,43,.3);
-}
-
-.hero:before {
-  content:"";
-  position:absolute;
-  inset:0;
-  background:repeating-linear-gradient(
-    125deg,transparent 0px,transparent 90px,
-    rgba(255,255,255,.015) 91px,transparent 93px
-  );
-  pointer-events:none;
+ min-height:650px;
+ position:relative;
+ display:flex;
+ align-items:center;
+ background:
+ linear-gradient(90deg,
+ rgba(0,0,0,.95) 0%,
+ rgba(0,0,0,.75) 45%,
+ rgba(0,0,0,.28) 100%),
+ linear-gradient(0deg,#080808 0%,transparent 30%),
+ url("https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=2000&q=85")
+ center/cover no-repeat;
+ border-bottom:2px solid var(--red);
 }
 
 .hero-content {
-  position:relative;
-  z-index:2;
-  padding:80px 0;
-  max-width:760px;
+ position:relative;
+ z-index:2;
+ padding:100px 0;
+ max-width:750px;
+ animation:enter 1s ease;
 }
 
-.eyebrow {
-  display:inline-block;
-  border:1px solid rgba(255,196,77,.4);
-  background:rgba(255,196,77,.08);
-  color:var(--gold);
-  padding:9px 14px;
-  border-radius:30px;
-  font-size:11px;
-  letter-spacing:2px;
-  font-weight:bold;
+@keyframes enter {
+ from {opacity:0;transform:translateY(25px);}
+ to {opacity:1;transform:translateY(0);}
+}
+
+.tag {
+ display:inline-block;
+ color:var(--gold);
+ border:1px solid #b88b4655;
+ background:#b88b4618;
+ padding:10px 16px;
+ border-radius:30px;
+ font-size:11px;
+ letter-spacing:3px;
+ font-weight:bold;
 }
 
 .hero h1 {
-  font-size:clamp(45px,8vw,86px);
-  line-height:.98;
-  font-weight:1000;
-  letter-spacing:-3px;
-  margin:25px 0 16px;
+ font-size:clamp(48px,9vw,100px);
+ line-height:.98;
+ font-weight:1000;
+ margin:25px 0 18px;
+ letter-spacing:-3px;
 }
 
-.hero h1 span {
-  color:var(--red);
-  text-shadow:0 0 30px rgba(255,32,43,.3);
-}
+.hero h1 span {color:var(--red);}
 
 .hero h2 {
-  font-size:clamp(17px,3vw,24px);
-  letter-spacing:3px;
-  color:var(--gold);
-  margin-bottom:20px;
+ font-size:clamp(17px,3vw,25px);
+ color:var(--gold);
+ letter-spacing:3px;
+ margin-bottom:20px;
 }
 
 .hero p {
-  color:#b9bac3;
-  font-size:16px;
-  line-height:1.8;
-  max-width:560px;
+ color:#ddd;
+ font-size:15px;
+ line-height:1.9;
+ max-width:570px;
 }
 
-.hero-actions {
-  display:flex;
-  flex-wrap:wrap;
-  gap:13px;
-  margin-top:30px;
+.actions {
+ display:flex;
+ flex-wrap:wrap;
+ gap:14px;
+ margin-top:30px;
 }
 
 .btn {
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:9px;
-  padding:15px 21px;
-  border-radius:7px;
-  font-size:13px;
-  font-weight:900;
-  transition:.25s;
-  border:1px solid transparent;
+ display:inline-block;
+ padding:15px 23px;
+ border-radius:5px;
+ font-size:12px;
+ font-weight:900;
+ letter-spacing:.5px;
+ transition:.3s;
 }
 
 .btn:hover {
-  transform:translateY(-3px);
+ transform:translateY(-4px);
 }
 
-.btn-red {
-  background:var(--red);
-  color:white;
-  box-shadow:0 7px 25px rgba(255,32,43,.22);
+.red-btn {
+ background:var(--red);
+ color:white;
+ box-shadow:0 5px 22px #f3212e44;
 }
 
-.btn-outline {
-  border-color:rgba(255,255,255,.3);
-  color:white;
+.gold-btn {
+ border:1px solid var(--gold);
+ color:var(--gold);
 }
 
-.btn-outline:hover {
-  border-color:var(--gold);
-  color:var(--gold);
+.hero-mark {
+ position:absolute;
+ right:7%;
+ top:50%;
+ transform:translateY(-50%);
+ width:300px;
+ height:300px;
+ border:2px solid #e8b95788;
+ border-radius:50%;
+ display:grid;
+ place-items:center;
+ background:radial-gradient(circle,#382719,#090909 70%);
+ box-shadow:0 0 60px #d69a3540;
 }
 
-.hero-emblem {
-  position:absolute;
-  right:5%;
-  top:50%;
-  transform:translateY(-50%);
-  width:min(350px,36vw);
-  aspect-ratio:1;
-  border:2px solid rgba(255,196,77,.5);
-  border-radius:50%;
-  background:radial-gradient(circle,#29202a,#0b0b10 68%);
-  display:grid;
-  place-items:center;
-  box-shadow:0 0 60px rgba(255,32,43,.15),
-             inset 0 0 40px rgba(255,32,43,.1);
+.hero-mark:before {
+ content:"♛";
+ position:absolute;
+ top:27px;
+ color:var(--gold);
+ font-size:55px;
 }
 
-.hero-emblem .lion {
-  font-size:clamp(90px,15vw,170px);
-  filter:drop-shadow(0 0 18px rgba(255,196,77,.4));
+.hero-mark .lion {
+ font-size:130px;
+ margin-top:35px;
+ filter:drop-shadow(0 0 15px #e8b95777);
 }
 
-.hero-emblem:before {
-  content:"♛";
-  position:absolute;
-  top:8%;
-  font-size:55px;
-  color:var(--gold);
+.hero-mark:after {
+ content:"SHERUX GAMING";
+ position:absolute;
+ bottom:28px;
+ color:var(--gold);
+ font-size:13px;
+ font-weight:900;
+ letter-spacing:3px;
 }
 
-.hero-emblem:after {
-  content:"SHERUX GAMING";
-  position:absolute;
-  bottom:12%;
-  font-size:14px;
-  font-weight:900;
-  letter-spacing:3px;
-  color:var(--gold);
+/* SECTION GENERAL */
+
+section {padding:85px 0;}
+
+.section-title {
+ text-align:center;
+ margin-bottom:45px;
 }
 
-.stats {
-  background:#111218;
-  border-bottom:1px solid var(--border);
+.section-title small {
+ color:var(--red);
+ font-size:11px;
+ letter-spacing:4px;
+ font-weight:bold;
 }
 
-.stats-inner {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  padding:25px 0;
-  text-align:center;
+.section-title h2 {
+ font-size:clamp(28px,5vw,43px);
+ margin-top:12px;
 }
 
-.stat strong {
-  display:block;
-  color:var(--gold);
-  font-size:20px;
-  margin-bottom:6px;
+.section-title h2 span {color:var(--red);}
+
+.section-title p {
+ color:var(--gray);
+ font-size:14px;
+ margin-top:12px;
+ line-height:1.8;
 }
 
-.stat span {
-  color:var(--muted);
-  font-size:12px;
+/* CATEGORY CARDS */
+
+.games {
+ background:#0c0c0e;
 }
 
-.section {
-  padding:85px 0;
-}
-
-.section-heading {
-  text-align:center;
-  margin-bottom:42px;
-}
-
-.section-heading .mini {
-  color:var(--red);
-  letter-spacing:3px;
-  font-size:11px;
-  font-weight:bold;
-}
-
-.section-heading h2 {
-  font-size:clamp(28px,5vw,39px);
-  margin-top:12px;
-}
-
-.section-heading h2 span {
-  color:var(--red);
-}
-
-.section-heading p {
-  color:var(--muted);
-  margin-top:12px;
-  font-size:14px;
-  line-height:1.7;
-}
-
-.games-grid {
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:17px;
+.game-grid {
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:18px;
 }
 
 .game-card {
-  position:relative;
-  overflow:hidden;
-  min-height:205px;
-  padding:25px 16px;
-  border:1px solid var(--border);
-  border-radius:13px;
-  background:linear-gradient(145deg,#25202a,#11131a 65%);
-  transition:.3s;
+ position:relative;
+ overflow:hidden;
+ min-height:220px;
+ background:linear-gradient(145deg,#25201d,#111);
+ border:1px solid #ffffff15;
+ border-radius:10px;
+ padding:27px 18px;
+ transition:.35s;
+}
+
+.game-card:after {
+ content:"";
+ position:absolute;
+ width:130px;
+ height:130px;
+ right:-55px;
+ bottom:-65px;
+ border-radius:50%;
+ background:#f3212e22;
 }
 
 .game-card:hover {
-  transform:translateY(-7px);
-  border-color:var(--red);
-  box-shadow:0 12px 30px rgba(255,32,43,.12);
+ transform:translateY(-9px);
+ border-color:var(--red);
+ box-shadow:0 15px 35px #f3212e20;
 }
 
-.game-card .icon {
-  font-size:43px;
-  margin-bottom:24px;
+.game-icon {
+ font-size:43px;
+ margin-bottom:25px;
 }
 
 .game-card h3 {
-  font-size:18px;
-  margin-bottom:8px;
+ font-size:18px;
+ margin-bottom:10px;
 }
 
 .game-card p {
-  color:var(--muted);
-  font-size:12px;
-  line-height:1.6;
+ color:var(--gray);
+ font-size:12px;
+ line-height:1.7;
 }
 
-.game-card .number {
-  position:absolute;
-  right:15px;
-  top:12px;
-  color:rgba(255,255,255,.08);
-  font-size:48px;
-  font-weight:900;
+.game-card small {
+ display:block;
+ color:var(--gold);
+ margin-top:18px;
+ letter-spacing:2px;
+ font-size:10px;
 }
+
+/* FEATURED VIDEO */
 
 .featured {
-  background:linear-gradient(180deg,#101116,#090a0e);
+ background:#101010;
 }
 
 .video-layout {
-  display:grid;
-  grid-template-columns:1.5fr 1fr;
-  gap:25px;
-  align-items:center;
-  background:var(--panel);
-  border:1px solid var(--border);
-  border-radius:15px;
-  padding:18px;
+ display:grid;
+ grid-template-columns:1.45fr 1fr;
+ gap:30px;
+ align-items:center;
+ background:#171717;
+ border:1px solid #ffffff18;
+ border-radius:12px;
+ padding:18px;
 }
 
 .video-frame {
-  width:100%;
-  aspect-ratio:16/9;
-  background:#000;
-  border-radius:10px;
-  overflow:hidden;
+ aspect-ratio:16/9;
+ width:100%;
+ background:#000;
+ border-radius:8px;
+ overflow:hidden;
 }
 
 .video-frame iframe {
-  width:100%;
-  height:100%;
-  border:0;
+ width:100%;
+ height:100%;
+ border:0;
+}
+
+.video-info small {
+ color:var(--gold);
+ letter-spacing:3px;
+ font-weight:bold;
+ font-size:11px;
 }
 
 .video-info h3 {
-  font-size:24px;
-  line-height:1.4;
-  margin-bottom:14px;
+ font-size:27px;
+ margin:17px 0;
+ line-height:1.35;
 }
 
-.video-info h3 span {
-  color:var(--red);
-}
+.video-info h3 span {color:var(--red);}
 
 .video-info p {
-  color:var(--muted);
-  line-height:1.8;
-  font-size:14px;
-  margin-bottom:23px;
+ color:var(--gray);
+ line-height:1.9;
+ font-size:14px;
+ margin-bottom:22px;
 }
 
-.video-label {
-  color:var(--gold);
-  font-size:11px;
-  letter-spacing:2px;
-  margin-bottom:12px;
-  font-weight:bold;
-}
+/* GALLERY */
 
 .gallery-grid {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:17px;
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:20px;
 }
 
 .gallery-card {
-  background:var(--panel);
-  border:1px solid var(--border);
-  border-radius:12px;
-  overflow:hidden;
-  transition:.3s;
+ overflow:hidden;
+ background:#151515;
+ border:1px solid #ffffff18;
+ border-radius:10px;
+ transition:.3s;
 }
 
 .gallery-card:hover {
-  border-color:var(--red);
-  transform:translateY(-4px);
+ transform:translateY(-6px);
+ border-color:var(--red);
 }
 
 .gallery-card img {
-  display:block;
-  width:100%;
-  aspect-ratio:16/9;
-  object-fit:cover;
-  background:#222;
+ width:100%;
+ aspect-ratio:16/9;
+ object-fit:cover;
+ display:block;
 }
 
-.gallery-info {
-  padding:17px;
-}
+.gallery-info {padding:19px;}
 
 .gallery-info h3 {
-  font-size:15px;
-  margin-bottom:9px;
+ font-size:16px;
+ margin-bottom:10px;
 }
 
 .gallery-info p {
-  font-size:12px;
-  color:var(--muted);
-  margin-bottom:14px;
+ color:var(--gray);
+ font-size:12px;
+ margin-bottom:16px;
 }
 
 .gallery-info a {
-  color:var(--red);
-  font-size:12px;
-  font-weight:bold;
+ color:var(--red);
+ font-size:12px;
+ font-weight:bold;
 }
 
+/* ABOUT */
+
 .about {
-  background:#101116;
-  border-top:1px solid var(--border);
-  border-bottom:1px solid var(--border);
+ background:linear-gradient(120deg,#1b1010,#0b0b0b);
+ border-top:1px solid #ffffff15;
+ border-bottom:1px solid #ffffff15;
 }
 
 .about-layout {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:45px;
-  align-items:center;
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:50px;
+ align-items:center;
 }
 
-.about-logo {
-  min-height:300px;
-  display:grid;
-  place-items:center;
-  background:radial-gradient(circle,#35212b,#11131a 65%);
-  border:1px solid rgba(255,196,77,.3);
-  border-radius:15px;
-  text-align:center;
+.about-emblem {
+ min-height:330px;
+ border:1px solid #e8b95755;
+ border-radius:12px;
+ background:
+ radial-gradient(circle,#4a241d,#161010 65%);
+ display:grid;
+ place-items:center;
+ text-align:center;
 }
 
-.about-logo .lion {
-  font-size:105px;
+.about-emblem div {
+ font-size:115px;
 }
 
-.about-logo strong {
-  display:block;
-  color:var(--gold);
-  font-size:23px;
-  margin-top:12px;
-  letter-spacing:2px;
+.about-emblem h3 {
+ color:var(--gold);
+ font-size:22px;
+ letter-spacing:3px;
+ margin-top:15px;
 }
 
 .about-text h2 {
-  font-size:34px;
-  margin-bottom:20px;
+ font-size:36px;
+ margin-bottom:20px;
 }
 
-.about-text h2 span {
-  color:var(--red);
-}
+.about-text h2 span {color:var(--red);}
 
 .about-text p {
-  color:var(--muted);
-  line-height:1.9;
-  font-size:14px;
-  margin-bottom:17px;
+ color:var(--gray);
+ line-height:1.9;
+ font-size:14px;
+ margin-bottom:17px;
 }
 
-.about-points {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:12px;
-  margin-top:22px;
+.about-list {
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:12px;
+ margin-top:25px;
 }
 
-.about-points div {
-  background:#191b23;
-  padding:13px;
-  border-radius:8px;
-  color:#ddd;
-  font-size:12px;
-  border-left:3px solid var(--red);
+.about-list div {
+ background:#171717;
+ border-left:3px solid var(--red);
+ padding:14px;
+ font-size:12px;
+ font-weight:bold;
+}
+
+/* SOCIAL */
+
+.social {
+ background:#0b0b0b;
 }
 
 .social-grid {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:20px;
-  max-width:750px;
-  margin:auto;
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:22px;
+ max-width:760px;
+ margin:auto;
 }
 
 .social-card {
-  background:linear-gradient(140deg,#1e1b22,#11131a);
-  border:1px solid var(--border);
-  border-radius:13px;
-  padding:30px 22px;
-  text-align:center;
-  transition:.3s;
+ text-align:center;
+ padding:38px 20px;
+ border:1px solid #ffffff18;
+ background:linear-gradient(145deg,#211a1a,#121212);
+ border-radius:12px;
+ transition:.3s;
 }
 
 .social-card:hover {
-  border-color:var(--red);
-  transform:translateY(-5px);
+ border-color:var(--red);
+ transform:translateY(-6px);
 }
 
-.social-icon {
-  font-size:40px;
-  margin-bottom:15px;
+.social-card .icon {
+ font-size:45px;
+ margin-bottom:18px;
 }
 
 .social-card h3 {
-  font-size:20px;
-  margin-bottom:9px;
+ font-size:22px;
+ margin-bottom:12px;
 }
 
 .social-card p {
-  color:var(--muted);
-  font-size:13px;
-  margin-bottom:20px;
+ color:var(--gray);
+ font-size:13px;
+ margin-bottom:22px;
 }
 
-.community {
-  padding:55px 20px;
-  background:linear-gradient(100deg,#38090d,#151016,#38090d);
-  text-align:center;
+/* CALL TO ACTION */
+
+.join {
+ text-align:center;
+ background:
+ linear-gradient(90deg,#29070a,#120a0b,#29070a);
+ border-top:1px solid #f3212e55;
+ border-bottom:1px solid #f3212e55;
+ padding:65px 15px;
 }
 
-.community h2 {
-  font-size:clamp(24px,5vw,36px);
-  margin-bottom:13px;
+.join h2 {
+ font-size:clamp(27px,5vw,42px);
+ margin-bottom:14px;
 }
 
-.community p {
-  color:#ddd;
-  font-size:14px;
-  margin-bottom:23px;
-  line-height:1.7;
+.join h2 span {color:var(--gold);}
+
+.join p {
+ color:#ccc;
+ line-height:1.8;
+ margin-bottom:25px;
 }
+
+/* FOOTER */
 
 footer {
-  padding:35px 15px;
-  text-align:center;
-  background:#050609;
-  border-top:1px solid var(--red);
+ background:#050505;
+ text-align:center;
+ padding:35px 15px;
 }
 
-.footer-brand {
-  font-size:21px;
-  font-weight:900;
+.footer-logo {
+ font-size:24px;
+ font-weight:900;
 }
 
-.footer-brand span {
-  color:var(--red);
-}
-
-footer p {
-  color:var(--muted);
-  font-size:12px;
-  margin-top:12px;
-  line-height:1.8;
-}
+.footer-logo span {color:var(--red);}
 
 .footer-links {
-  display:flex;
-  justify-content:center;
-  gap:20px;
-  flex-wrap:wrap;
-  margin-top:19px;
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:22px;
+ margin:22px 0;
 }
 
 .footer-links a {
-  color:#ccc;
-  font-size:12px;
+ color:#bbb;
+ font-size:12px;
 }
 
-.footer-links a:hover {
-  color:var(--red);
+footer p {
+ color:#777;
+ font-size:12px;
+ line-height:1.8;
 }
+
+/* MOBILE */
 
 @media(max-width:850px) {
-  .hero-emblem {
-    opacity:.24;
-    right:-60px;
-    width:320px;
-  }
-
-  .hero-content {
-    max-width:680px;
-  }
-
-  .games-grid {
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .video-layout {
-    grid-template-columns:1fr;
-  }
-
-  .gallery-grid {
-    grid-template-columns:repeat(2,1fr);
-  }
+ .hero-mark {
+  width:230px;
+  height:230px;
+  right:2%;
+  opacity:.35;
+ }
+ .hero-mark .lion {font-size:95px;}
+ .game-grid {grid-template-columns:repeat(2,1fr);}
+ .video-layout {grid-template-columns:1fr;}
+ .gallery-grid {grid-template-columns:repeat(2,1fr);}
 }
 
 @media(max-width:600px) {
-  .navbar {
-    min-height:66px;
-  }
+ .navbar {min-height:68px;}
+ .brand {font-size:16px;}
+ .logo {width:37px;height:37px;}
+ .menu {display:block;}
 
-  .brand {
-    font-size:17px;
-  }
+ .nav-links {
+  display:none;
+  position:absolute;
+  top:68px;
+  left:0;
+  width:100%;
+  background:#080808;
+  padding:15px 5%;
+  flex-direction:column;
+  align-items:stretch;
+  gap:0;
+  border-bottom:2px solid var(--red);
+ }
 
-  .brand-icon {
-    width:36px;
-    height:36px;
-  }
+ .nav-links.open {display:flex;}
 
-  .menu-btn {
-    display:block;
-  }
+ .nav-links a {
+  padding:15px 5px;
+  border-bottom:1px solid #ffffff12;
+ }
 
-  .nav-links {
-    display:none;
-    position:absolute;
-    left:0;
-    top:66px;
-    width:100%;
-    padding:20px;
-    background:#0b0c11;
-    border-bottom:1px solid var(--red);
-    flex-direction:column;
-    align-items:stretch;
-    gap:0;
-  }
+ .hero {min-height:570px;}
+ .hero-content {padding:80px 0;}
+ .hero-mark {right:-100px;opacity:.16;}
+ .hero h1 {letter-spacing:-2px;}
 
-  .nav-links.open {
-    display:flex;
-  }
+ section {padding:60px 0;}
 
-  .nav-links a {
-    padding:14px 8px;
-    border-bottom:1px solid var(--border);
-  }
+ .game-grid {gap:11px;}
+ .game-card {min-height:185px;padding:20px 13px;}
+ .game-card h3 {font-size:15px;}
+ .game-icon {font-size:35px;}
 
-  .hero {
-    min-height:480px;
-  }
-
-  .hero-content {
-    padding:75px 0;
-  }
-
-  .hero h1 {
-    letter-spacing:-2px;
-  }
-
-  .hero p {
-    font-size:14px;
-  }
-
-  .hero-emblem {
-    right:-80px;
-    opacity:.13;
-  }
-
-  .stats-inner {
-    gap:10px;
-  }
-
-  .stat strong {
-    font-size:16px;
-  }
-
-  .stat span {
-    font-size:10px;
-  }
-
-  .section {
-    padding:60px 0;
-  }
-
-  .games-grid {
-    gap:10px;
-  }
-
-  .game-card {
-    min-height:170px;
-    padding:20px 12px;
-  }
-
-  .game-card .icon {
-    font-size:35px;
-  }
-
-  .game-card h3 {
-    font-size:15px;
-  }
-
-  .gallery-grid {
-    grid-template-columns:1fr;
-  }
-
-  .about-layout {
-    grid-template-columns:1fr;
-    gap:25px;
-  }
-
-  .about-logo {
-    min-height:220px;
-  }
-
-  .about-text h2 {
-    font-size:28px;
-  }
-
-  .social-grid {
-    grid-template-columns:1fr;
-  }
-
-  .video-info h3 {
-    font-size:20px;
-  }
+ .gallery-grid {grid-template-columns:1fr;}
+ .about-layout {grid-template-columns:1fr;gap:28px;}
+ .about-emblem {min-height:240px;}
+ .about-text h2 {font-size:29px;}
+ .social-grid {grid-template-columns:1fr;}
 }
 </style>
 </head>
@@ -796,359 +681,336 @@ footer p {
 <body>
 
 <header>
-  <div class="container navbar">
+ <div class="container navbar">
 
-    <a class="brand" href="#home">
-      <div class="brand-icon">♛</div>
-      <div>SHERUX <span>GAMING</span></div>
-    </a>
+  <a href="#home" class="brand">
+   <div class="logo">♛</div>
+   <div>SHERUX <span>GAMING</span></div>
+  </a>
 
-    <button class="menu-btn" id="menuBtn"
-      aria-label="Open navigation menu"
-      aria-expanded="false">☰</button>
+  <button class="menu" id="menuBtn"
+   aria-label="Open menu" aria-expanded="false">☰</button>
 
-    <nav class="nav-links" id="navLinks">
-      <a href="#home">HOME</a>
-      <a href="#games">GAMES</a>
-      <a href="#videos">VIDEOS</a>
-      <a href="#about">ABOUT</a>
-      <a href="#social">SOCIAL</a>
-      <a class="nav-btn"
-        href="https://youtube.com/@sheruxgaming-x2f"
-        target="_blank" rel="noopener">▶ SUBSCRIBE</a>
-    </nav>
+  <nav class="nav-links" id="navLinks">
+   <a href="#home">HOME</a>
+   <a href="#games">GAMES</a>
+   <a href="#videos">VIDEOS</a>
+   <a href="#about">ABOUT</a>
+   <a href="#social">SOCIAL</a>
+   <a class="subscribe"
+    href="https://youtube.com/@sheruxgaming-x2f"
+    target="_blank" rel="noopener">▶ SUBSCRIBE</a>
+  </nav>
 
-  </div>
+ </div>
 </header>
 
 <main>
 
+<!-- HERO -->
+
 <section class="hero" id="home">
-  <div class="container">
-    <div class="hero-content">
+ <div class="container">
 
-      <div class="eyebrow">♛ OFFICIAL GAMING WEBSITE</div>
+  <div class="hero-content">
 
-      <h1>SHERUX <span>GAMING</span></h1>
+   <div class="tag">♛ THE OFFICIAL GAMING WORLD</div>
 
-      <h2>WELCOME TO MY GAMING WORLD</h2>
+   <h1>SHERUX <span>GAMING</span></h1>
 
-      <p>
-        Experience the world of realistic driving games.
-        Trucks, supercars, buses and tractors.
-        Watch the gameplay and join the journey!
-      </p>
+   <h2>DRIVE LIKE A KING!</h2>
 
-      <div class="hero-actions">
-        <a class="btn btn-red"
-          href="https://youtube.com/@sheruxgaming-x2f"
-          target="_blank" rel="noopener">
-          ▶ SUBSCRIBE ON YOUTUBE
-        </a>
+   <p>
+    Welcome to my gaming world.
+    Experience exciting truck driving,
+    car racing, bus simulation and tractor adventures.
+    This is where every journey begins.
+   </p>
 
-        <a class="btn btn-outline" href="#videos">
-          WATCH LATEST VIDEO →
-        </a>
-      </div>
+   <div class="actions">
+    <a class="btn red-btn"
+     href="https://youtube.com/@sheruxgaming-x2f"
+     target="_blank" rel="noopener">
+     ▶ SUBSCRIBE NOW
+    </a>
 
-    </div>
+    <a class="btn gold-btn" href="#videos">
+     EXPLORE VIDEOS →
+    </a>
+   </div>
+
   </div>
+ </div>
 
-  <div class="hero-emblem">
-    <div class="lion">🦁</div>
-  </div>
+ <div class="hero-mark">
+  <div class="lion">🦁</div>
+ </div>
 </section>
 
-<section class="stats">
-  <div class="container stats-inner">
+<!-- GAMES -->
 
-    <div class="stat">
-      <strong>4+</strong>
-      <span>GAMING CATEGORIES</span>
-    </div>
+<section class="games" id="games">
+ <div class="container">
 
-    <div class="stat">
-      <strong>24/7</strong>
-      <span>GAMING PASSION</span>
-    </div>
+  <div class="section-title">
+   <small>EXPLORE OUR WORLD</small>
+   <h2>MY GAMING <span>UNIVERSE</span></h2>
+   <p>Choose your favourite gaming experience.</p>
+  </div>
 
-    <div class="stat">
-      <strong>ONE</strong>
-      <span>GAMING COMMUNITY</span>
-    </div>
+  <div class="game-grid">
+
+   <div class="game-card">
+    <div class="game-icon">🚛</div>
+    <h3>TRUCK SIMULATOR</h3>
+    <p>Highway journeys and realistic truck driving.</p>
+    <small>01 / TRUCK</small>
+   </div>
+
+   <div class="game-card">
+    <div class="game-icon">🏎️</div>
+    <h3>CAR GAMING</h3>
+    <p>Exciting car driving and racing adventures.</p>
+    <small>02 / CAR</small>
+   </div>
+
+   <div class="game-card">
+    <div class="game-icon">🚌</div>
+    <h3>BUS SIMULATOR</h3>
+    <p>Passenger journeys and bus driving.</p>
+    <small>03 / BUS</small>
+   </div>
+
+   <div class="game-card">
+    <div class="game-icon">🚜</div>
+    <h3>TRACTOR GAMING</h3>
+    <p>Tractor driving and farming adventures.</p>
+    <small>04 / TRACTOR</small>
+   </div>
 
   </div>
+ </div>
 </section>
 
-<section class="section" id="games">
-  <div class="container">
+<!-- FEATURED VIDEO -->
 
-    <div class="section-heading">
-      <div class="mini">EXPLORE THE GAMES</div>
-      <h2>MY GAMING <span>WORLD</span></h2>
-      <p>Choose your favourite gaming category.</p>
-    </div>
+<section class="featured" id="videos">
+ <div class="container">
 
-    <div class="games-grid">
-
-      <div class="game-card">
-        <span class="number">01</span>
-        <div class="icon">🚛</div>
-        <h3>TRUCK GAMING</h3>
-        <p>Realistic truck driving and highway journeys.</p>
-      </div>
-
-      <div class="game-card">
-        <span class="number">02</span>
-        <div class="icon">🏎️</div>
-        <h3>CAR GAMING</h3>
-        <p>Fast cars, racing and exciting drives.</p>
-      </div>
-
-      <div class="game-card">
-        <span class="number">03</span>
-        <div class="icon">🚌</div>
-        <h3>BUS GAMING</h3>
-        <p>Bus simulator and passenger journeys.</p>
-      </div>
-
-      <div class="game-card">
-        <span class="number">04</span>
-        <div class="icon">🚜</div>
-        <h3>TRACTOR GAMING</h3>
-        <p>Tractor simulator and farming adventures.</p>
-      </div>
-
-    </div>
+  <div class="section-title">
+   <small>WATCH THE GAMEPLAY</small>
+   <h2>FEATURED <span>VIDEO</span></h2>
+   <p>Latest gaming adventure from our YouTube channel.</p>
   </div>
-</section>
 
-<section class="section featured" id="videos">
-  <div class="container">
+  <div class="video-layout">
 
-    <div class="section-heading">
-      <div class="mini">WATCH AND ENJOY</div>
-      <h2>LATEST <span>GAMING VIDEO</span></h2>
-      <p>Watch the latest SHERUX GAMING gameplay.</p>
-    </div>
+   <div class="video-frame">
+    <iframe
+     src="https://www.youtube.com/embed/Wpce0jFSMmo"
+     title="SHERUX GAMING Truck Driving"
+     loading="lazy"
+     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+     allowfullscreen>
+    </iframe>
+   </div>
 
-    <div class="video-layout">
+   <div class="video-info">
+    <small>FEATURED / TRUCK DRIVING</small>
 
-      <div class="video-frame">
-        <iframe
-          src="https://www.youtube.com/embed/Wpce0jFSMmo"
-          title="SHERUX GAMING Truck Driving Gameplay"
-          loading="lazy"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allowfullscreen>
-        </iframe>
-      </div>
+    <h3>THE ULTIMATE <span>TRUCK JOURNEY</span></h3>
 
-      <div class="video-info">
-        <div class="video-label">FEATURED VIDEO / TRUCK GAMING</div>
-
-        <h3>TRUCK DRIVING <span>GAMEPLAY</span></h3>
-
-        <p>
-          Welcome to SHERUX GAMING!
-          Watch the realistic truck driving adventure.
-          Enjoy the highway journey and support the channel.
-          Like, Share and Subscribe!
-        </p>
-
-        <a class="btn btn-red"
-          href="https://youtube.com/watch?v=Wpce0jFSMmo"
-          target="_blank" rel="noopener">
-          ▶ WATCH ON YOUTUBE
-        </a>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-
-    <div class="section-heading">
-      <div class="mini">MORE GAMING CONTENT</div>
-      <h2>VIDEO <span>GALLERY</span></h2>
-      <p>Explore more videos from our gaming channel.</p>
-    </div>
-
-    <div class="gallery-grid">
-
-      <article class="gallery-card">
-        <a href="https://youtube.com/@sheruxgaming-x2f"
-           target="_blank" rel="noopener">
-          <img
-            src="https://img.youtube.com/vi/Wpce0jFSMmo/hqdefault.jpg"
-            alt="Truck driving gameplay thumbnail"
-            loading="lazy">
-        </a>
-        <div class="gallery-info">
-          <h3>TRUCK DRIVING JOURNEY</h3>
-          <p>Realistic truck driving gameplay.</p>
-          <a href="https://youtube.com/watch?v=Wpce0jFSMmo"
-             target="_blank" rel="noopener">
-            WATCH VIDEO →
-          </a>
-        </div>
-      </article>
-
-      <article class="gallery-card">
-        <a href="https://youtube.com/@sheruxgaming-x2f"
-           target="_blank" rel="noopener">
-          <img
-            src="https://placehold.co/640x360/17121b/ffffff?text=CAR+GAMING"
-            alt="Car gaming category"
-            loading="lazy">
-        </a>
-        <div class="gallery-info">
-          <h3>CAR GAMING</h3>
-          <p>Explore car driving gameplay.</p>
-          <a href="https://youtube.com/@sheruxgaming-x2f"
-             target="_blank" rel="noopener">
-            EXPLORE CHANNEL →
-          </a>
-        </div>
-      </article>
-
-      <article class="gallery-card">
-        <a href="https://youtube.com/@sheruxgaming-x2f"
-           target="_blank" rel="noopener">
-          <img
-            src="https://placehold.co/640x360/17121b/ffffff?text=BUS+GAMING"
-            alt="Bus gaming category"
-            loading="lazy">
-        </a>
-        <div class="gallery-info">
-          <h3>BUS GAMING</h3>
-          <p>Enjoy bus simulator adventures.</p>
-          <a href="https://youtube.com/@sheruxgaming-x2f"
-             target="_blank" rel="noopener">
-            EXPLORE CHANNEL →
-          </a>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<section class="section about" id="about">
-  <div class="container about-layout">
-
-    <div class="about-logo">
-      <div>
-        <div class="lion">🦁</div>
-        <strong>♛ SHERUX GAMING ♛</strong>
-      </div>
-    </div>
-
-    <div class="about-text">
-      <div class="video-label">OUR GAMING IDENTITY</div>
-
-      <h2>ABOUT <span>SHERUX GAMING</span></h2>
-
-      <p>
-        Welcome to SHERUX GAMING, my gaming world!
-        This is a gaming channel focused on truck driving,
-        car games, bus simulators and tractor gameplay.
-      </p>
-
-      <p>
-        Our goal is to share entertaining gaming videos
-        and build a community of gaming lovers.
-        Join the journey and enjoy every drive!
-      </p>
-
-      <div class="about-points">
-        <div>✓ TRUCK SIMULATOR</div>
-        <div>✓ CAR DRIVING</div>
-        <div>✓ BUS SIMULATOR</div>
-        <div>✓ TRACTOR GAMING</div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<section class="section" id="social">
-  <div class="container">
-
-    <div class="section-heading">
-      <div class="mini">STAY CONNECTED</div>
-      <h2>FOLLOW <span>SHERUX GAMING</span></h2>
-      <p>Join us on social media and never miss an update.</p>
-    </div>
-
-    <div class="social-grid">
-
-      <div class="social-card">
-        <div class="social-icon">▶️</div>
-        <h3>YOUTUBE</h3>
-        <p>Watch gaming videos and subscribe to the channel.</p>
-
-        <a class="btn btn-red"
-          href="https://youtube.com/@sheruxgaming-x2f"
-          target="_blank" rel="noopener">
-          SUBSCRIBE NOW
-        </a>
-      </div>
-
-      <div class="social-card">
-        <div class="social-icon">📸</div>
-        <h3>INSTAGRAM</h3>
-        <p>Follow the gaming journey and latest updates.</p>
-
-        <a class="btn btn-outline"
-          href="https://instagram.com/sheruxgaming"
-          target="_blank" rel="noopener">
-          FOLLOW NOW
-        </a>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-<section class="community">
-  <div class="container">
-    <h2>DRIVE LIKE A KING!</h2>
     <p>
-      Thank you for visiting SHERUX GAMING.
-      Watch, share and become part of our gaming journey.
+     Watch the truck driving adventure from SHERUX GAMING.
+     Enjoy the journey and support the channel.
+     More gaming videos are waiting for you!
     </p>
 
-    <a class="btn btn-red"
-      href="https://youtube.com/@sheruxgaming-x2f"
-      target="_blank" rel="noopener">
-      JOIN THE GAMING WORLD →
+    <a class="btn red-btn"
+     href="https://youtube.com/watch?v=Wpce0jFSMmo"
+     target="_blank" rel="noopener">
+     WATCH ON YOUTUBE →
     </a>
+   </div>
+
   </div>
+ </div>
+</section>
+
+<!-- GALLERY -->
+
+<section>
+ <div class="container">
+
+  <div class="section-title">
+   <small>MORE ENTERTAINMENT</small>
+   <h2>GAMING <span>GALLERY</span></h2>
+   <p>Discover more from the SHERUX GAMING channel.</p>
+  </div>
+
+  <div class="gallery-grid">
+
+   <div class="gallery-card">
+    <a href="https://youtube.com/watch?v=Wpce0jFSMmo"
+     target="_blank" rel="noopener">
+     <img
+      src="https://img.youtube.com/vi/Wpce0jFSMmo/hqdefault.jpg"
+      alt="Truck driving video"
+      loading="lazy">
+    </a>
+    <div class="gallery-info">
+     <h3>TRUCK DRIVING JOURNEY</h3>
+     <p>Watch the featured truck driving video.</p>
+     <a href="https://youtube.com/watch?v=Wpce0jFSMmo"
+      target="_blank" rel="noopener">WATCH VIDEO →</a>
+    </div>
+   </div>
+
+   <div class="gallery-card">
+    <a href="https://youtube.com/@sheruxgaming-x2f"
+     target="_blank" rel="noopener">
+     <img
+      src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=80"
+      alt="Car gaming"
+      loading="lazy">
+    </a>
+    <div class="gallery-info">
+     <h3>CAR GAMING</h3>
+     <p>Explore car driving content on our channel.</p>
+     <a href="https://youtube.com/@sheruxgaming-x2f"
+      target="_blank" rel="noopener">EXPLORE CHANNEL →</a>
+    </div>
+   </div>
+
+   <div class="gallery-card">
+    <a href="https://youtube.com/@sheruxgaming-x2f"
+     target="_blank" rel="noopener">
+     <img
+      src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=800&q=80"
+      alt="Bus transport"
+      loading="lazy">
+    </a>
+    <div class="gallery-info">
+     <h3>BUS GAMING</h3>
+     <p>Explore bus simulator gameplay.</p>
+     <a href="https://youtube.com/@sheruxgaming-x2f"
+      target="_blank" rel="noopener">EXPLORE CHANNEL →</a>
+    </div>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+ <div class="container about-layout">
+
+  <div class="about-emblem">
+   <div>
+    <div>♛</div>
+    <div>🦁</div>
+    <h3>SHERUX GAMING</h3>
+   </div>
+  </div>
+
+  <div class="about-text">
+   <h2>ABOUT <span>US</span></h2>
+
+   <p>
+    Welcome to SHERUX GAMING!
+    This is a gaming channel dedicated to
+    truck driving, car games, bus simulators
+    and tractor gameplay.
+   </p>
+
+   <p>
+    Enjoy exciting gaming adventures,
+    explore new journeys and become
+    part of our growing gaming community.
+   </p>
+
+   <div class="about-list">
+    <div>✓ TRUCK DRIVING</div>
+    <div>✓ CAR GAMING</div>
+    <div>✓ BUS SIMULATOR</div>
+    <div>✓ TRACTOR GAMING</div>
+   </div>
+  </div>
+
+ </div>
+</section>
+
+<!-- SOCIAL -->
+
+<section class="social" id="social">
+ <div class="container">
+
+  <div class="section-title">
+   <small>CONNECT WITH US</small>
+   <h2>FOLLOW <span>SHERUX GAMING</span></h2>
+   <p>Join us on social media.</p>
+  </div>
+
+  <div class="social-grid">
+
+   <div class="social-card">
+    <div class="icon">▶️</div>
+    <h3>YOUTUBE</h3>
+    <p>Watch videos and subscribe to our channel.</p>
+    <a class="btn red-btn"
+     href="https://youtube.com/@sheruxgaming-x2f"
+     target="_blank" rel="noopener">
+     SUBSCRIBE NOW
+    </a>
+   </div>
+
+   <div class="social-card">
+    <div class="icon">📸</div>
+    <h3>INSTAGRAM</h3>
+    <p>Follow our gaming updates and journey.</p>
+    <a class="btn gold-btn"
+     href="https://instagram.com/sheruxgaming"
+     target="_blank" rel="noopener">
+     FOLLOW NOW
+    </a>
+   </div>
+
+  </div>
+ </div>
+</section>
+
+<!-- FINAL BANNER -->
+
+<section class="join">
+ <div class="container">
+  <h2>DREAM BIG. <span>PLAY BIG.</span></h2>
+  <p>Thank you for visiting SHERUX GAMING.</p>
+
+  <a class="btn red-btn"
+   href="https://youtube.com/@sheruxgaming-x2f"
+   target="_blank" rel="noopener">
+   JOIN THE GAMING WORLD →
+  </a>
+ </div>
 </section>
 
 </main>
 
 <footer>
-  <div class="footer-brand">
-    ♛ SHERUX <span>GAMING</span>
-  </div>
+ <div class="footer-logo">♛ SHERUX <span>GAMING</span></div>
 
-  <div class="footer-links">
-    <a href="#home">HOME</a>
-    <a href="#games">GAMES</a>
-    <a href="#videos">VIDEOS</a>
-    <a href="#about">ABOUT</a>
-    <a href="#social">SOCIAL</a>
-  </div>
+ <div class="footer-links">
+  <a href="#home">HOME</a>
+  <a href="#games">GAMES</a>
+  <a href="#videos">VIDEOS</a>
+  <a href="#about">ABOUT</a>
+  <a href="#social">SOCIAL</a>
+ </div>
 
-  <p>© 2026 SHERUX GAMING. All rights reserved.</p>
-  <p>DREAM BIG | PLAY BIG | DRIVE LIKE A KING</p>
+ <p>© 2026 SHERUX GAMING. All rights reserved.</p>
+ <p>DRIVE LIKE A KING!</p>
 </footer>
 
 <script>
@@ -1156,17 +1018,17 @@ const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
 
 menuBtn.addEventListener("click", function() {
-  const isOpen = navLinks.classList.toggle("open");
-  menuBtn.setAttribute("aria-expanded", isOpen);
-  menuBtn.textContent = isOpen ? "✕" : "☰";
+ const opened = navLinks.classList.toggle("open");
+ menuBtn.setAttribute("aria-expanded", opened);
+ menuBtn.textContent = opened ? "✕" : "☰";
 });
 
 document.querySelectorAll(".nav-links a").forEach(function(link) {
-  link.addEventListener("click", function() {
-    navLinks.classList.remove("open");
-    menuBtn.setAttribute("aria-expanded", "false");
-    menuBtn.textContent = "☰";
-  });
+ link.addEventListener("click", function() {
+  navLinks.classList.remove("open");
+  menuBtn.textContent = "☰";
+  menuBtn.setAttribute("aria-expanded", "false");
+ });
 });
 </script>
 
