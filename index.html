@@ -1,54 +1,148 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SHERUX GAMING</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SHERUX GAMING</title>
 
-    <style>
-        body {
-            background: #111;
-            color: white;
-            font-family: Arial;
-            text-align: center;
-            padding: 30px 10px;
-        }
-
-        h1 {
-            color: red;
-            font-size: 35px;
-        }
-
-        .card {
-            background: #222;
-            padding: 25px;
-            border-radius: 15px;
-            margin: 20px auto;
-            max-width: 400px;
-        }
-
-        button {
-            background: red;
-            color: white;
-            border: none;
-            padding: 14px 25px;
-            border-radius: 8px;
-        }
-    </style>
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #090909;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+header {
+  background: #151515;
+  padding: 22px 12px;
+  text-align: center;
+  border-bottom: 2px solid red;
+}
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  color: red;
+}
+nav {
+  padding: 15px;
+  text-align: center;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+.hero {
+  text-align: center;
+  padding: 65px 15px;
+  background: linear-gradient(135deg,#280000,#111,#300000);
+}
+.hero h1 {
+  font-size: 38px;
+  color: red;
+}
+.hero p {
+  color: #ddd;
+  font-size: 17px;
+}
+.btn {
+  display: inline-block;
+  background: red;
+  color: white;
+  padding: 14px 22px;
+  margin: 10px 5px;
+  text-decoration: none;
+  border-radius: 7px;
+  font-weight: bold;
+}
+section {
+  padding: 35px 15px;
+  text-align: center;
+}
+h2 {
+  color: red;
+}
+.games {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 15px;
+  max-width: 600px;
+  margin: auto;
+}
+.game {
+  background: #202020;
+  padding: 25px 8px;
+  border: 1px solid #444;
+  border-radius: 12px;
+  font-size: 19px;
+}
+.social {
+  background: #171717;
+  padding: 30px 10px;
+}
+footer {
+  background: #050505;
+  padding: 20px;
+  text-align: center;
+  color: #aaa;
+  border-top: 1px solid #333;
+}
+</style>
 </head>
 
 <body>
 
-    <h1>SHERUX GAMING</h1>
+<header>
+  <div class="logo">SHERUX GAMING</div>
+  <p>DRIVE LIKE A KING!</p>
+</header>
 
-    <div class="card">
-        <h2>WELCOME TO MY GAMING WORLD</h2>
-        <p>Truck | Car | Bus | Tractor</p>
-        <p>DRIVE LIKE A KING!</p>
+<nav>
+  <a href="#home">Home</a>
+  <a href="#games">Games</a>
+  <a href="#social">Social</a>
+</nav>
 
-        <button>SUBSCRIBE</button>
-    </div>
+<div class="hero" id="home">
+  <h1>WELCOME TO MY GAMING WORLD</h1>
+  <p>Gaming is my passion. Driving is my style!</p>
+  <p>TRUCK | CAR | BUS | TRACTOR</p>
+
+  <a class="btn"
+  href="https://youtube.com/@sheruxgaming-x2f"
+  target="_blank">SUBSCRIBE ON YOUTUBE</a>
+</div>
+
+<section id="games">
+  <h2>MY GAMING WORLD</h2>
+
+  <div class="games">
+    <div class="game">TRUCK GAMING</div>
+    <div class="game">CAR GAMING</div>
+    <div class="game">BUS GAMING</div>
+    <div class="game">TRACTOR GAMING</div>
+  </div>
+</section>
+
+<section class="social" id="social">
+  <h2>FOLLOW ME</h2>
+
+  <a class="btn"
+  href="https://youtube.com/@sheruxgaming-x2f"
+  target="_blank">YOUTUBE</a>
+
+  <a class="btn"
+  href="https://instagram.com/sheruxgaming"
+  target="_blank">INSTAGRAM</a>
+</section>
+
+<footer>
+  <p>© 2026 SHERUX GAMING</p>
+  <p>THANKS FOR VISITING!</p>
+</footer>
 
 </body>
 </html>
